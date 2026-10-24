@@ -15,6 +15,10 @@ on:
         required: false
         default: ''
 
+# Allow the default GITHUB_TOKEN to create/update releases and upload assets
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: macos-latest
