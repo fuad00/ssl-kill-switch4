@@ -1,4 +1,13 @@
-# SSL Kill Switch 4
+# SSL Kill Switch 4 (Discontinued on GitHub)
+
+> [!IMPORTANT]
+> **This GitHub repository is archived and read-only.** Development and support on GitHub have ended. No further updates or releases will be published here.
+>
+> Project repository on [Codeberg](https://codeberg.org/fuad/ssl-kill-switch4).
+
+The original README is preserved below for historical reference.
+
+---
 
 Next Generation of the iOS/macOS tweak **SSL Kill Switch** — with much, *much* more support.
 
